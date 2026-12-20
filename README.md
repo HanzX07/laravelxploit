@@ -52,7 +52,7 @@ payloads.
 ## Installation
 
 ```bash
-git clone https://github.com/<you>/laraxploit
+git clone https://github.com/HanzX07/laravelxploit
 cd laraxploit
 pip3 install -r requirements.txt
 python3 hx.py
