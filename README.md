@@ -12,6 +12,9 @@ signed-snapshot RCE.
 
 ## Table of Contents
 
+- [Vectors](#vectors)
+- [Installation](#installation)
+- [Usage](#usage)
 - [Attack Chains](#attack-chains)
   - [Vector 1 — acl=false → HX07 loader drop](#vector-1--aclfalsetrue--hx07-loader-drop)
   - [Vector 2 — CVE-2024-21546](#vector-2--cve-2024-21546)
