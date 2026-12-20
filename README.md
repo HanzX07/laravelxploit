@@ -33,4 +33,5 @@ password matching the hash in the shell source.
 ```bash
 git clone https://github.com/<you>/laraxploit
 cd laraxploit
-pip install -r requirements.txt
+pip3 install -r requirements.txt
+python3 hx.py
