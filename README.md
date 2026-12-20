@@ -30,6 +30,25 @@ Password Shell : hanz
 
 ---
 
+## Harvest list for the operator:
+
+shells.txt — clean list for a shell checker. Feed to your HX07 login flow.
+
+uploads_deployed.txt — full audit trail. Includes UPLOADED (login gate,
+not confirmed) and UNVERIFIED. Use to re-probe manually.
+
+rce_confirmed.txt — CVE-2024-21546 command output already captured.
+
+livewire_rce.txt — CVE-2025-54068 command output already captured.
+
+LeakENV.txt — raw .env dumps. Contains DB credentials, mail config,
+sometimes AWS keys, Stripe secrets, etc. Treat as sensitive.
+
+weak_sites.txt — acl=false endpoints, for reprocessing with different
+payloads.
+
+---
+
 ## Installation
 
 ```bash
