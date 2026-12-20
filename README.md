@@ -55,10 +55,4 @@ payloads.
 git clone https://github.com/HanzX07/laravelxploit
 cd laraxploit
 pip3 install -r requirements.txt
-python3 hx.py```
-
----
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+python3 hx.py
