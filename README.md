@@ -26,6 +26,8 @@ Vector 1 is a placement step, not RCE. It drops a loader that fetches HX07 from
 a remote URL and evals it. After the drop, you log in to HX07 with the bcrypt
 password matching the hash in the shell source.
 
+Password Shell : hanz
+
 ---
 
 ## Installation
