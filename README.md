@@ -10,24 +10,6 @@ signed-snapshot RCE.
 
 ---
 
-## Table of Contents
-
-- [Vectors](#vectors)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Attack Chains](#attack-chains)
-  - [Vector 1: acl=false HX07 loader drop](#vector-1-aclfalse-hx07-loader-drop)
-  - [Vector 2: CVE-2024-21546 UniSharp LFM trailing-dot RCE](#vector-2-cve-2024-21546-unisharp-lfm-trailing-dot-rce)
-  - [Vector 3: env leak harvest](#vector-3-env-leak-harvest)
-  - [Vector 4: CVE-2025-54068 Livewire v3 hydration RCE](#vector-4-cve-2025-54068-livewire-v3-hydration-rce)
-- [Output Files](#output-files)
-- [Concurrency](#concurrency)
-- [Requirements](#requirements)
-- [Limitations](#limitations)
-- [Credits](#credits)
-
----
-
 ## Vectors
 
 | # | Vector | Class | Requires | Reliability |
